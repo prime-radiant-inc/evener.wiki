@@ -4,8 +4,8 @@
 
 Wall-clock and turn-index time, phases of work, latency and idle gaps — where the hours and tokens actually went.
 
-### [Tempo Atlas](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/idea-1.html)
-![Tempo Atlas](transcript-viz/thumbs/gpt56-a-1.png)
+### [Tempo Atlas](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-1.html)
+![Tempo Atlas](UX-Research/transcript-viz/thumbs/gpt56-a-1.png)
 
 A wall-clock seismograph of session tempo across main, delegates, jobs, and watches.
 
@@ -13,10 +13,10 @@ A wall-clock seismograph of session tempo across main, delegates, jobs, and watc
 
 **Long-Session Scaling** — Thousands of calls aggregate into minute-level actor lanes, with a wall-clock/turn-index toggle and drill-down to phases or consequential moments.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/idea-1.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-1.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/README.md)
 
-### [Context Current](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/idea-2.html)
-![Context Current](transcript-viz/thumbs/gpt56-a-2.png)
+### [Context Current](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-2.html)
+![Context Current](UX-Research/transcript-viz/thumbs/gpt56-a-2.png)
 
 A context river where delegation branches, evidence rejoins, and compaction becomes a visible waterfall.
 
@@ -24,10 +24,10 @@ A context river where delegation branches, evidence rejoins, and compaction beco
 
 **Long-Session Scaling** — Causal flows and memory regimes replace individual payload bodies; ribbon width encodes context mass while branches preserve provenance.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/idea-2.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-2.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/README.md)
 
-### [Session Score](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/idea-3.html)
-![Session Score](transcript-viz/thumbs/gpt56-a-3.png)
+### [Session Score](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-3.html)
+![Session Score](UX-Research/transcript-viz/thumbs/gpt56-a-3.png)
 
 A musical score in which every durable turn is a beat and every anomaly breaks the rhythm.
 
@@ -35,7 +35,7 @@ A musical score in which every durable turn is a beat and every anomaly breaks t
 
 **Long-Session Scaling** — Every one of 286 turns remains represented as a fixed beat in stacked 12-turn measures; filters and beat inspection expose detail without changing position.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/idea-3.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/transcript-viz/gpt56-a/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-3.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/README.md)
 
 ---
-[← Back to index](Home)
+[← Back to UX research index](UX-Research/Transcript-Viz-Proposals)

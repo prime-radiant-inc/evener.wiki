@@ -1,10 +1,13 @@
-**Transcript-viz proposals**
+**[Home](Home)**
 
-[Index](Home)
+**UX research**
+- [Transcript-viz proposals](UX-Research/Transcript-Viz-Proposals)
+  - [Overview-first navigation](UX-Research/TranscriptViz-k3-a)
+  - [Causality & structure](UX-Research/TranscriptViz-k3-b)
+  - [Time & rhythm](UX-Research/TranscriptViz-gpt56-a)
+  - [Semantic zoom & narrative](UX-Research/TranscriptViz-gpt56-b)
+  - [Dense pattern surfaces](UX-Research/TranscriptViz-glm52-a)
+  - [Interaction-centric exploration](UX-Research/TranscriptViz-glm52-b)
 
-- [Overview-first navigation](TranscriptViz-k3-a)
-- [Causality & structure](TranscriptViz-k3-b)
-- [Time & rhythm](TranscriptViz-gpt56-a)
-- [Semantic zoom & narrative](TranscriptViz-gpt56-b)
-- [Dense pattern surfaces](TranscriptViz-glm52-a)
-- [Interaction-centric exploration](TranscriptViz-glm52-b)
+**Tooling**
+- [Overview](Tooling/Overview)
