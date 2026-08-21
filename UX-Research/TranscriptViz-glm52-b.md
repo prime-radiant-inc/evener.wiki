@@ -13,7 +13,7 @@ A query-driven filtered strip + brush-linked detail pane.
 
 **Long-Session Scaling** — Constant-width strip regardless of turn count; query collapses irrelevant turns (dimmed) and keeps relevant ones highlighted, so 245 turns / 1,600 tools / 3 compactions stay navigable.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-1.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-1.html)
 
 ### [Delegate Cascade — Interactive Delegation Tree Explorer](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-2.html)
 ![Delegate Cascade — Interactive Delegation Tree Explorer](UX-Research/transcript-viz/thumbs/glm52-b-2.png)
@@ -24,7 +24,7 @@ An interactive 3-level delegation tree laid out by spawn time.
 
 **Long-Session Scaling** — Delegation forms a bounded tree, not a linear list — a 7-node, 3-level tree stays legible across hundreds of turns and thousands of tool calls because hierarchy compresses the list.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-2.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-2.html)
 
 ### [Cost & Compaction Atlas — Cost-over-Time Explorer](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-3.html)
 ![Cost & Compaction Atlas — Cost-over-Time Explorer](UX-Research/transcript-viz/thumbs/glm52-b-3.png)
@@ -35,7 +35,7 @@ A two-axis stacked bar chart showing token/context cost over turns with compacti
 
 **Long-Session Scaling** — Constant-width x-axis maps any turn count into the same space; compaction partitions long sessions into legible phases; tool-type toggles keep the chart from drowning in call volume.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-3.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-b/idea-3.html)
 
 ---
-[← Back to UX research index](UX-Research/Transcript-Viz-Proposals)
+[← Back to UX research index](Transcript-Viz-Proposals)

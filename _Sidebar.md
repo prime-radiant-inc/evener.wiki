@@ -10,4 +10,4 @@
   - [Interaction-centric exploration](UX-Research/TranscriptViz-glm52-b)
 
 **Tooling**
-- [Overview](Tooling/Overview)
+- [Overview](Tooling)

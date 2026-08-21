@@ -13,7 +13,7 @@ A wall-clock seismograph of session tempo across main, delegates, jobs, and watc
 
 **Long-Session Scaling** — Thousands of calls aggregate into minute-level actor lanes, with a wall-clock/turn-index toggle and drill-down to phases or consequential moments.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-1.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-1.html)
 
 ### [Context Current](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-2.html)
 ![Context Current](UX-Research/transcript-viz/thumbs/gpt56-a-2.png)
@@ -24,7 +24,7 @@ A context river where delegation branches, evidence rejoins, and compaction beco
 
 **Long-Session Scaling** — Causal flows and memory regimes replace individual payload bodies; ribbon width encodes context mass while branches preserve provenance.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-2.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-2.html)
 
 ### [Session Score](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-3.html)
 ![Session Score](UX-Research/transcript-viz/thumbs/gpt56-a-3.png)
@@ -35,7 +35,7 @@ A musical score in which every durable turn is a beat and every anomaly breaks t
 
 **Long-Session Scaling** — Every one of 286 turns remains represented as a fixed beat in stacked 12-turn measures; filters and beat inspection expose detail without changing position.
 
-[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-3.html) · [Slot README](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/README.md)
+[Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/gpt56-a/idea-3.html)
 
 ---
-[← Back to UX research index](UX-Research/Transcript-Viz-Proposals)
+[← Back to UX research index](Transcript-Viz-Proposals)
