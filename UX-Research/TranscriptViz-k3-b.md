@@ -38,4 +38,4 @@ A forensic ledger of 14 auto-clustered episodes (cause→mechanism→outcome str
 [Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/k3-b/idea-3.html)
 
 ---
-[← Back to UX research index](Transcript-Viz-Proposals)
+[← Back to index](Transcript-Viz-Proposals) · [Other round: realtime live-HUD set](Realtime-Viz-Proposals)

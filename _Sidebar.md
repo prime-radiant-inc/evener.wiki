@@ -1,13 +1,20 @@
 **[Home](Home)**
 
 **UX research**
-- [Transcript-viz proposals](UX-Research/Transcript-Viz-Proposals)
-  - [Overview-first navigation](UX-Research/TranscriptViz-k3-a)
-  - [Causality & structure](UX-Research/TranscriptViz-k3-b)
-  - [Time & rhythm](UX-Research/TranscriptViz-gpt56-a)
-  - [Semantic zoom & narrative](UX-Research/TranscriptViz-gpt56-b)
-  - [Dense pattern surfaces](UX-Research/TranscriptViz-glm52-a)
-  - [Interaction-centric exploration](UX-Research/TranscriptViz-glm52-b)
+- [Transcript-viz (retrospective)](Transcript-Viz-Proposals)
+  - [Overview-first navigation](TranscriptViz-k3-a)
+  - [Causality & structure](TranscriptViz-k3-b)
+  - [Time & rhythm](TranscriptViz-gpt56-a)
+  - [Semantic zoom & narrative](TranscriptViz-gpt56-b)
+  - [Dense pattern surfaces](TranscriptViz-glm52-a)
+  - [Interaction-centric exploration](TranscriptViz-glm52-b)
+- [Realtime session viz](Realtime-Viz-Proposals)
+  - [Realtime: Overview-first navigation](RealtimeViz-k3-a)
+  - [Realtime: Causality & structure](RealtimeViz-k3-b)
+  - [Realtime: Time & rhythm](RealtimeViz-gpt56-a)
+  - [Realtime: Semantic zoom & narrative](RealtimeViz-gpt56-b)
+  - [Realtime: Dense pattern surfaces](RealtimeViz-glm52-a)
+  - [Realtime: Interaction-centric exploration](RealtimeViz-glm52-b)
 
 **Tooling**
 - [Overview](Tooling)

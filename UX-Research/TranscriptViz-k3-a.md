@@ -38,4 +38,4 @@ A zoomable cost-decomposition icicle that attributes every token/minute/tool-cal
 [Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/k3-a/idea-3.html)
 
 ---
-[← Back to UX research index](Transcript-Viz-Proposals)
+[← Back to index](Transcript-Viz-Proposals) · [Other round: realtime live-HUD set](Realtime-Viz-Proposals)

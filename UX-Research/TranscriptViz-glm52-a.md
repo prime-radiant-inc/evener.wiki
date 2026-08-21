@@ -38,4 +38,4 @@ The 3-level delegation tree as an icicle with stacked micro-ribbons showing tool
 [Interactive mockup (raw HTML — download & open locally)](https://raw.githubusercontent.com/wiki/prime-radiant-inc/evener/UX-Research/transcript-viz/glm52-a/idea-3.html)
 
 ---
-[← Back to UX research index](Transcript-Viz-Proposals)
+[← Back to index](Transcript-Viz-Proposals) · [Other round: realtime live-HUD set](Realtime-Viz-Proposals)

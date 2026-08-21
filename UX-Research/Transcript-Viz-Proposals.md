@@ -1,8 +1,8 @@
-# Transcript-comprehension visualization — 18 proposals
+# Transcript-comprehension visualization — 18 proposals (retrospective)
 
-UX research experiment, 2026-08-21: six design delegates (2 × **kimi/k3**, 2 × **codex-personal/gpt-5.6-sol**, 2 × **lunaroute/glm-5.2-vision**) each proposed 3 novel visualizations for comprehending an evener session transcript on screen, grounded in the real session model (turns, tool calls, delegates, shell jobs, watches, compaction folds, errors).
+UX research experiment, 2026-08-21 — **round 1: retrospective comprehension of a finished session.** Six design delegates (2 × **kimi/k3**, 2 × **codex-personal/gpt-5.6-sol**, 2 × **lunaroute/glm-5.2-vision**) each proposed 3 visualizations for understanding everything that happened in a very long session on screen.
 
-Every mockup is a self-contained HTML page rendering a synthetic very-long session (≈250–290 turns, 1,500–2,500 tool calls, 3-level delegation, 2–3 compactions, jobs, an error/retry episode). Wiki pages can't render interactive HTML, so each idea embeds a screenshot and links the raw HTML for download.
+Every mockup is a self-contained HTML page rendering a synthetic session (≈250–290 turns, 1,500–2,500 tool calls, 3-level delegation, 2–3 compactions, jobs, an error/retry episode). Wiki pages can't render interactive HTML, so each idea embeds a screenshot and links the raw HTML for download.
 
 ## [Overview-first navigation](TranscriptViz-k3-a)
 *kimi/k3 · k3-a* — The whole session's shape at a glance, with fast jump-to-detail — the owner's minimap intuition, pushed hard.
@@ -77,4 +77,4 @@ Every mockup is a self-contained HTML page rendering a synthetic very-long sessi
 **[Cost & Compaction Atlas — Cost-over-Time Explorer](TranscriptViz-glm52-b)** — A two-axis stacked bar chart showing token/context cost over turns with compaction boundaries as phase walls.
 
 ---
-[← Wiki home](Home)
+[Other round: realtime live-HUD set](Realtime-Viz-Proposals) · [← Wiki home](Home)
