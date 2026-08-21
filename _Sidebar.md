@@ -11,3 +11,7 @@
 
 **Tooling**
 - [Overview](Tooling)
+- [CLI & binaries](Tooling-CLI)
+- [Hub web UI & TUI](Tooling-Web-UI)
+- [evener-doctor](Tooling-Doctor)
+- [Concepts](Tooling-Concepts)
