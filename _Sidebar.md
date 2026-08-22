@@ -15,6 +15,13 @@
   - [Realtime: Semantic zoom & narrative](RealtimeViz-gpt56-b)
   - [Realtime: Dense pattern surfaces](RealtimeViz-glm52-a)
   - [Realtime: Interaction-centric exploration](RealtimeViz-glm52-b)
+- [Compact components](Compact-Viz-Proposals)
+  - [Compact: Overview-first navigation](CompactViz-k3-a)
+  - [Compact: Causality & structure](CompactViz-k3-b)
+  - [Compact: Time & rhythm](CompactViz-gpt56-a)
+  - [Compact: Semantic zoom & narrative](CompactViz-gpt56-b)
+  - [Compact: Dense pattern surfaces](CompactViz-glm52-a)
+  - [Compact: Interaction-centric exploration](CompactViz-glm52-b)
 
 **Tooling**
 - [Overview](Tooling)
